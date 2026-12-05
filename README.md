@@ -71,7 +71,7 @@ The website highlights several project directions, including one separately main
 | WhatsApp workflow automation | A concept for handling common enquiries, routing conversations, and enabling human handoff |
 | AI assistant experiments | Conversational interfaces for information retrieval and routine task support |
 | Model evaluation dashboard | A possible dashboard for experiment metrics, test cases, and model comparisons |
-| Spam Email Classifier | A separately maintained Python/FastAPI prototype with spam classification, email ownership verification, and provider-event monitoring. Source code is available; public hosting is pending. |
+| Spam Email Classifier | A separately maintained Python/FastAPI prototype with spam classification, email ownership verification, and provider-event monitoring. [Open the source repository](https://github.com/christian-tiaan/Synvoraith-AI-Labs-Spam-Email-Classifier). Public hosting is pending. |
 
 The first four rows are project concepts and exploration areas. The Spam Email Classifier has a separate source repository and automated tests, but it is not yet a public hosted service. Its deployment is pending persistent database and email-provider configuration.
 
