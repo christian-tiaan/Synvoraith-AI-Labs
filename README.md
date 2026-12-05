@@ -63,7 +63,7 @@ The lab follows an iterative process:
 
 ## Example project directions
 
-The website currently highlights several possible project directions:
+The website highlights several project directions, including one separately maintained machine-learning prototype:
 
 | Project direction | What it explores |
 |---|---|
@@ -71,8 +71,9 @@ The website currently highlights several possible project directions:
 | WhatsApp workflow automation | A concept for handling common enquiries, routing conversations, and enabling human handoff |
 | AI assistant experiments | Conversational interfaces for information retrieval and routine task support |
 | Model evaluation dashboard | A possible dashboard for experiment metrics, test cases, and model comparisons |
+| Spam Email Classifier | A separately maintained Python/FastAPI prototype with spam classification, email ownership verification, and provider-event monitoring. Source code is available; public hosting is pending. |
 
-These are project concepts and exploration areas presented by the website. Their inclusion does not imply that a production-ready implementation, live integration, or deployed service is currently available.
+The first four rows are project concepts and exploration areas. The Spam Email Classifier has a separate source repository and automated tests, but it is not yet a public hosted service. Its deployment is pending persistent database and email-provider configuration.
 
 ## Website features
 
@@ -82,7 +83,7 @@ The repository contains a single-page, responsive website with:
 - Navigation links to the About, Capabilities, Process, and Projects sections.
 - A capabilities overview covering six AI and technology areas.
 - A five-stage development process.
-- Example project-direction cards.
+- Project cards for research directions and a separately maintained Spam Email Classifier source repository.
 - A contact section linking to the Synvoraith AI LinkedIn page.
 - Synvoraith logo and brand artwork from the repository assets.
 - A LinkedIn post embed.
@@ -174,7 +175,7 @@ The workflow can be started manually or when a GitHub release is created. Its cu
 ## Current scope and limitations
 
 - The repository currently provides a static informational website.
-- The AI areas and project cards describe interests and example directions, not necessarily completed products.
+- Most AI areas and project cards describe interests and example directions; the Spam Email Classifier is a separately maintained source-code prototype with a hosted deployment still pending.
 - The website does not itself train or host machine-learning models.
 - No application API, backend service, database, or authentication system is included.
 - The project cards do not provide live WhatsApp, chatbot, or model-evaluation integrations.
